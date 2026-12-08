@@ -1,0 +1,265 @@
+﻿variable,code,libelle
+etat_civil,1,Célibataire
+etat_civil,2,Marié(e)
+etat_civil,3,Veuf(ve)
+etat_civil,4,Divorcé(e)
+etat_civil,5,Union de fait
+etat_civil,6,Séparé(e)
+sexe,1,Homme
+sexe,0,Femme
+regime_cours,1,Jour
+regime_cours,0,Soir
+international,1,Oui
+international,0,Non
+deplace,1,Oui
+deplace,0,Non
+besoins_speciaux,1,Oui
+besoins_speciaux,0,Non
+debiteur,1,Oui
+debiteur,0,Non
+frais_a_jour,1,Oui
+frais_a_jour,0,Non
+boursier,1,Oui
+boursier,0,Non
+mode_candidature,1,1ère phase - contingent général
+mode_candidature,2,Ordonnance n° 612/93
+mode_candidature,5,1ère phase - contingent spécial (Açores)
+mode_candidature,7,Titulaires d'autres diplômes de l'enseignement supérieur
+mode_candidature,10,Ordonnance n° 854-B/99
+mode_candidature,15,Étudiant international (licence)
+mode_candidature,16,1ère phase - contingent spécial (Madère)
+mode_candidature,17,2ème phase - contingent général
+mode_candidature,18,3ème phase - contingent général
+mode_candidature,26,"Ordonnance n° 533-A/99, point b2 (plan différent)"
+mode_candidature,27,"Ordonnance n° 533-A/99, point b3 (autre établissement)"
+mode_candidature,39,Plus de 23 ans
+mode_candidature,42,Transfert
+mode_candidature,43,Changement de filière
+mode_candidature,44,Titulaires d'un diplôme de spécialisation technologique
+mode_candidature,51,Changement d'établissement/de filière
+mode_candidature,53,Titulaires d'un diplôme de cycle court
+mode_candidature,57,Changement d'établissement/de filière (international)
+filiere,33,Technologies de production de biocarburants
+filiere,171,Animation et conception multimédia
+filiere,8014,Service social (cours du soir)
+filiere,9003,Agronomie
+filiere,9070,Conception de communication
+filiere,9085,Soins infirmiers vétérinaires
+filiere,9119,Ingénierie informatique
+filiere,9130,Équiculture
+filiere,9147,Gestion
+filiere,9238,Service social
+filiere,9254,Tourisme
+filiere,9500,Soins infirmiers
+filiere,9556,Hygiène bucco-dentaire
+filiere,9670,Gestion de la publicité et du marketing
+filiere,9773,Journalisme et communication
+filiere,9853,Éducation de base
+filiere,9991,Gestion (cours du soir)
+diplome_precedent,1,Enseignement secondaire
+diplome_precedent,2,Supérieur - licence
+diplome_precedent,3,Supérieur - diplôme
+diplome_precedent,4,Supérieur - master
+diplome_precedent,5,Supérieur - doctorat
+diplome_precedent,6,Fréquentation de l'enseignement supérieur
+diplome_precedent,9,12e année - non terminée
+diplome_precedent,10,11e année - non terminée
+diplome_precedent,12,Autre - 11e année
+diplome_precedent,14,10e année
+diplome_precedent,15,10e année - non terminée
+diplome_precedent,19,Enseignement de base 3e cycle (9e/10e/11e année) ou équivalent
+diplome_precedent,38,Enseignement de base 2e cycle (6e/7e/8e année) ou équivalent
+diplome_precedent,39,Formation technique spécialisée
+diplome_precedent,40,Supérieur - licence (1er cycle)
+diplome_precedent,42,Formation technique supérieure professionnelle
+diplome_precedent,43,Supérieur - master (2e cycle)
+nationalite,1,Portugais
+nationalite,2,Allemand
+nationalite,6,Espagnol
+nationalite,11,Italien
+nationalite,13,Néerlandais
+nationalite,14,Anglais
+nationalite,17,Lituanien
+nationalite,21,Angolais
+nationalite,22,Capverdien
+nationalite,24,Guinéen
+nationalite,25,Mozambicain
+nationalite,26,Santoméen
+nationalite,32,Turc
+nationalite,41,Brésilien
+nationalite,62,Roumain
+nationalite,100,Moldave
+nationalite,101,Mexicain
+nationalite,103,Ukrainien
+nationalite,105,Russe
+nationalite,108,Cubain
+nationalite,109,Colombien
+qualif_mere,1,Secondaire - 12e année ou équivalent
+qualif_mere,2,Supérieur - licence
+qualif_mere,3,Supérieur - diplôme
+qualif_mere,4,Supérieur - master
+qualif_mere,5,Supérieur - doctorat
+qualif_mere,6,Fréquentation de l'enseignement supérieur
+qualif_mere,9,12e année - non terminée
+qualif_mere,10,11e année - non terminée
+qualif_mere,11,7e année (ancienne)
+qualif_mere,12,Autre - 11e année
+qualif_mere,13,2e année du cours complémentaire du lycée
+qualif_mere,14,10e année
+qualif_mere,18,Cours de commerce général
+qualif_mere,19,Enseignement de base 3e cycle (9e/10e/11e année) ou équivalent
+qualif_mere,20,Cours complémentaire du secondaire
+qualif_mere,22,Cours technico-professionnel
+qualif_mere,25,Cours complémentaire du secondaire - non terminé
+qualif_mere,26,7e année
+qualif_mere,27,2e cycle du secondaire général
+qualif_mere,29,9e année - non validée
+qualif_mere,30,8e année
+qualif_mere,31,Cours général d'administration et de commerce
+qualif_mere,33,Comptabilité et administration complémentaires
+qualif_mere,34,Inconnu
+qualif_mere,35,Analphabète
+qualif_mere,36,Sait lire sans avoir suivi 4 ans de scolarité
+qualif_mere,37,Enseignement de base 1er cycle (4e/5e année) ou équivalent
+qualif_mere,38,Enseignement de base 2e cycle (6e/7e/8e année) ou équivalent
+qualif_mere,39,Cours de spécialisation technologique
+qualif_mere,40,Supérieur - licence (1er cycle)
+qualif_mere,41,Études supérieures spécialisées
+qualif_mere,42,Cours technique supérieur professionnel
+qualif_mere,43,Supérieur - master (2e cycle)
+qualif_mere,44,Supérieur - doctorat (3e cycle)
+qualif_pere,1,Secondaire - 12e année ou équivalent
+qualif_pere,2,Supérieur - licence
+qualif_pere,3,Supérieur - diplôme
+qualif_pere,4,Supérieur - master
+qualif_pere,5,Supérieur - doctorat
+qualif_pere,6,Fréquentation de l'enseignement supérieur
+qualif_pere,9,12e année - non terminée
+qualif_pere,10,11e année - non terminée
+qualif_pere,11,7e année (ancienne)
+qualif_pere,12,Autre - 11e année
+qualif_pere,13,2e année du cours complémentaire du lycée
+qualif_pere,14,10e année
+qualif_pere,18,Cours de commerce général
+qualif_pere,19,Enseignement de base 3e cycle (9e/10e/11e année) ou équivalent
+qualif_pere,20,Cours complémentaire du secondaire
+qualif_pere,22,Cours technico-professionnel
+qualif_pere,25,Cours complémentaire du secondaire - non terminé
+qualif_pere,26,7e année
+qualif_pere,27,2e cycle du secondaire général
+qualif_pere,29,9e année - non validée
+qualif_pere,30,8e année
+qualif_pere,31,Cours général d'administration et de commerce
+qualif_pere,33,Comptabilité et administration complémentaires
+qualif_pere,34,Inconnu
+qualif_pere,35,Analphabète
+qualif_pere,36,Sait lire sans avoir suivi 4 ans de scolarité
+qualif_pere,37,Enseignement de base 1er cycle (4e/5e année) ou équivalent
+qualif_pere,38,Enseignement de base 2e cycle (6e/7e/8e année) ou équivalent
+qualif_pere,39,Cours de spécialisation technologique
+qualif_pere,40,Supérieur - licence (1er cycle)
+qualif_pere,41,Études supérieures spécialisées
+qualif_pere,42,Cours technique supérieur professionnel
+qualif_pere,43,Supérieur - master (2e cycle)
+qualif_pere,44,Supérieur - doctorat (3e cycle)
+profession_mere,0,Étudiant
+profession_mere,1,"Dirigeants, directeurs et cadres supérieurs"
+profession_mere,2,Spécialistes des activités intellectuelles et scientifiques
+profession_mere,3,Techniciens et professions intermédiaires
+profession_mere,4,Personnel administratif
+profession_mere,5,"Services à la personne, sécurité et vendeurs"
+profession_mere,6,"Agriculteurs et ouvriers qualifiés (agriculture, pêche, sylviculture)"
+profession_mere,7,"Ouvriers qualifiés de l'industrie, de la construction et artisans"
+profession_mere,8,Opérateurs de machines et ouvriers de montage
+profession_mere,9,Ouvriers non qualifiés
+profession_mere,10,Forces armées
+profession_mere,90,Autre situation
+profession_mere,99,(vide)
+profession_mere,101,Officiers des forces armées
+profession_mere,102,Sergents des forces armées
+profession_mere,103,Autres personnels des forces armées
+profession_mere,112,Directeurs de services administratifs et commerciaux
+profession_mere,114,"Directeurs d'hôtels, restaurants, commerces et autres services"
+profession_mere,121,"Spécialistes des sciences physiques, mathématiques, ingénierie"
+profession_mere,122,Professionnels de la santé
+profession_mere,123,Enseignants
+profession_mere,124,"Spécialistes de la finance, comptabilité, administration, relations publiques"
+profession_mere,125,Spécialistes des TIC
+profession_mere,131,Techniciens scientifiques et d'ingénierie (niveau intermédiaire)
+profession_mere,132,Techniciens de la santé (niveau intermédiaire)
+profession_mere,134,"Techniciens des services juridiques, sociaux, sportifs, culturels (niveau intermédiaire)"
+profession_mere,135,Techniciens des TIC
+profession_mere,141,"Employés de bureau, secrétaires, saisie de données"
+profession_mere,143,"Opérateurs de comptabilité, statistiques, services financiers"
+profession_mere,144,Autres personnels de soutien administratif
+profession_mere,151,Personnel de services à la personne
+profession_mere,152,Vendeurs
+profession_mere,153,Personnel de soins personnels
+profession_mere,154,Services de protection et sécurité
+profession_mere,161,Agriculteurs et ouvriers agricoles qualifiés
+profession_mere,163,"Agriculture de subsistance, pêche, chasse"
+profession_mere,171,Ouvriers qualifiés du bâtiment (hors électriciens)
+profession_mere,172,Ouvriers qualifiés de la métallurgie et du travail des métaux
+profession_mere,173,"Ouvriers qualifiés de l'imprimerie, instruments de précision, bijouterie, artisans"
+profession_mere,174,Ouvriers qualifiés de l'électricité et de l'électronique
+profession_mere,175,"Ouvriers de l'agroalimentaire, du bois, de l'habillement et autres métiers"
+profession_mere,181,Opérateurs d'installations fixes et de machines
+profession_mere,182,Ouvriers de montage
+profession_mere,183,Conducteurs de véhicules et d'engins mobiles
+profession_mere,191,Personnel de nettoyage
+profession_mere,192,"Ouvriers non qualifiés de l'agriculture, élevage, pêche, sylviculture"
+profession_mere,193,"Ouvriers non qualifiés (industries extractives, construction, fabrication, transports)"
+profession_mere,194,Aides à la préparation des repas
+profession_mere,195,Vendeurs ambulants et prestataires de rue
+profession_pere,0,Étudiant
+profession_pere,1,"Dirigeants, directeurs et cadres supérieurs"
+profession_pere,2,Spécialistes des activités intellectuelles et scientifiques
+profession_pere,3,Techniciens et professions intermédiaires
+profession_pere,4,Personnel administratif
+profession_pere,5,"Services à la personne, sécurité et vendeurs"
+profession_pere,6,"Agriculteurs et ouvriers qualifiés (agriculture, pêche, sylviculture)"
+profession_pere,7,"Ouvriers qualifiés de l'industrie, de la construction et artisans"
+profession_pere,8,Opérateurs de machines et ouvriers de montage
+profession_pere,9,Ouvriers non qualifiés
+profession_pere,10,Forces armées
+profession_pere,90,Autre situation
+profession_pere,99,(vide)
+profession_pere,101,Officiers des forces armées
+profession_pere,102,Sergents des forces armées
+profession_pere,103,Autres personnels des forces armées
+profession_pere,112,Directeurs de services administratifs et commerciaux
+profession_pere,114,"Directeurs d'hôtels, restaurants, commerces et autres services"
+profession_pere,121,"Spécialistes des sciences physiques, mathématiques, ingénierie"
+profession_pere,122,Professionnels de la santé
+profession_pere,123,Enseignants
+profession_pere,124,"Spécialistes de la finance, comptabilité, administration, relations publiques"
+profession_pere,125,Spécialistes des TIC
+profession_pere,131,Techniciens scientifiques et d'ingénierie (niveau intermédiaire)
+profession_pere,132,Techniciens de la santé (niveau intermédiaire)
+profession_pere,134,"Techniciens des services juridiques, sociaux, sportifs, culturels (niveau intermédiaire)"
+profession_pere,135,Techniciens des TIC
+profession_pere,141,"Employés de bureau, secrétaires, saisie de données"
+profession_pere,143,"Opérateurs de comptabilité, statistiques, services financiers"
+profession_pere,144,Autres personnels de soutien administratif
+profession_pere,151,Personnel de services à la personne
+profession_pere,152,Vendeurs
+profession_pere,153,Personnel de soins personnels
+profession_pere,154,Services de protection et sécurité
+profession_pere,161,Agriculteurs et ouvriers agricoles qualifiés
+profession_pere,163,"Agriculture de subsistance, pêche, chasse"
+profession_pere,171,Ouvriers qualifiés du bâtiment (hors électriciens)
+profession_pere,172,Ouvriers qualifiés de la métallurgie et du travail des métaux
+profession_pere,173,"Ouvriers qualifiés de l'imprimerie, instruments de précision, bijouterie, artisans"
+profession_pere,174,Ouvriers qualifiés de l'électricité et de l'électronique
+profession_pere,175,"Ouvriers de l'agroalimentaire, du bois, de l'habillement et autres métiers"
+profession_pere,181,Opérateurs d'installations fixes et de machines
+profession_pere,182,Ouvriers de montage
+profession_pere,183,Conducteurs de véhicules et d'engins mobiles
+profession_pere,191,Personnel de nettoyage
+profession_pere,192,"Ouvriers non qualifiés de l'agriculture, élevage, pêche, sylviculture"
+profession_pere,193,"Ouvriers non qualifiés (industries extractives, construction, fabrication, transports)"
+profession_pere,194,Aides à la préparation des repas
+profession_pere,195,Vendeurs ambulants et prestataires de rue
+cible,Dropout,Abandon
+cible,Enrolled,Toujours inscrit
+cible,Graduate,Diplômé

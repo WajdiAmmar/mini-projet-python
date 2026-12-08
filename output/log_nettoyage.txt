@@ -1,0 +1,10 @@
+Départ : 4424 lignes, 35 colonnes
+1. Valeurs manquantes : 0 -> OK
+2. Doublons : 0 -> OK
+3. Valeurs incohérentes : 7 règles testées, 0 ligne(s) concernée(s) -> OK
+4. Types et formats : OK (nombres et texte corrects, noms de colonnes propres)
+5. Colonnes supprimées (même valeur pour presque tous, et peu de lien avec l'abandon) :
+   - international : 97.5% identiques ; abandon 32% (majorité) contre 29% (minorité)
+   - nationalite : 97.5% identiques ; abandon 32% (majorité) contre 29% (minorité)
+   - besoins_speciaux : 98.8% identiques ; abandon 32% (majorité) contre 33% (minorité)
+Arrivée : 4424 lignes, 32 colonnes -> ./output/dataset_propre.csv

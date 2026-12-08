@@ -1,0 +1,36 @@
+﻿variable,nom_original,categorie,type,description,valeurs
+id_anonyme,-,Identifiant,texte,Identifiant anonymisé séquentiel,ETU0001 à ETU4424
+etat_civil,Marital status,Profil,catégoriel,Situation familiale,"1 célibataire, 2 marié(e), 3 veuf(ve), 4 divorcé(e), 5 union de fait, 6 séparé(e)"
+sexe,Gender,Profil,binaire,Sexe,"1 homme, 0 femme"
+age_inscription,Age at enrollment,Profil,entier,Âge à l'inscription,années
+nationalite,Nacionality,Profil,catégoriel,Nationalité,code UCI (voir table_decodage)
+international,International,Profil,binaire,Étudiant international,"1 = oui, 0 = non"
+deplace,Displaced,Profil,binaire,Déplacé de son lieu de résidence,"1 = oui, 0 = non"
+besoins_speciaux,Educational special needs,Profil,binaire,Besoins éducatifs spéciaux,"1 = oui, 0 = non"
+diplome_precedent,Previous qualification,Parcours antérieur,catégoriel,Niveau du diplôme précédent,code UCI (voir table_decodage)
+note_diplome_precedent,Previous qualification (grade),Parcours antérieur,réel,Note du diplôme précédent,0 à 200
+note_admission,Admission grade,Parcours antérieur,réel,Note d'admission,0 à 200
+mode_candidature,Application mode,Inscription,catégoriel,Mode de candidature,code UCI (voir table_decodage)
+ordre_candidature,Application order,Inscription,entier,Rang du vœu,0 = premier choix ... 9 = dernier
+filiere,Course,Inscription,catégoriel,Filière suivie,"code UCI, 17 filières (voir table_decodage)"
+regime_cours,Daytime/evening attendance,Inscription,binaire,Cours de jour ou du soir,"1 jour, 0 soir"
+qualif_mere,Mother's qualification,Contexte social,catégoriel,Niveau d'études de la mère,code UCI (voir table_decodage)
+qualif_pere,Father's qualification,Contexte social,catégoriel,Niveau d'études du père,code UCI (voir table_decodage)
+profession_mere,Mother's occupation,Contexte social,catégoriel,Profession de la mère,code UCI (voir table_decodage)
+profession_pere,Father's occupation,Contexte social,catégoriel,Profession du père,code UCI (voir table_decodage)
+debiteur,Debtor,Situation financière,binaire,Dettes envers l'établissement,"1 = oui, 0 = non"
+frais_a_jour,Tuition fees up to date,Situation financière,binaire,Frais de scolarité à jour,"1 = oui, 0 = non"
+boursier,Scholarship holder,Situation financière,binaire,Boursier,"1 = oui, 0 = non"
+s1_creditees,Curricular units 1st sem (credited),Académique,entier,Unités créditées (reconnues) au 1st semestre,nombre
+s1_inscrites,Curricular units 1st sem (enrolled),Académique,entier,Unités inscrites au 1st semestre,nombre
+s1_evaluations,Curricular units 1st sem (evaluations),Académique,entier,Évaluations passées au 1st semestre,nombre
+s1_validees,Curricular units 1st sem (approved),Académique,entier,Unités validées au 1st semestre,nombre
+s1_moyenne,Curricular units 1st sem (grade),Académique,réel,Moyenne du 1st semestre,0 à 20
+s1_sans_eval,Curricular units 1st sem (without evaluations),Académique,entier,Unités sans évaluation au 1st semestre,nombre
+s2_creditees,Curricular units 2nd sem (credited),Académique,entier,Unités créditées (reconnues) au 2nd semestre,nombre
+s2_inscrites,Curricular units 2nd sem (enrolled),Académique,entier,Unités inscrites au 2nd semestre,nombre
+s2_evaluations,Curricular units 2nd sem (evaluations),Académique,entier,Évaluations passées au 2nd semestre,nombre
+s2_validees,Curricular units 2nd sem (approved),Académique,entier,Unités validées au 2nd semestre,nombre
+s2_moyenne,Curricular units 2nd sem (grade),Académique,réel,Moyenne du 2nd semestre,0 à 20
+s2_sans_eval,Curricular units 2nd sem (without evaluations),Académique,entier,Unités sans évaluation au 2nd semestre,nombre
+cible,Target,Cible,catégoriel,Devenir de l'étudiant,"Dropout (abandon), Enrolled (inscrit), Graduate (diplômé)"

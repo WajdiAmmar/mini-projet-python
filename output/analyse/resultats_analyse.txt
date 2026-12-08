@@ -1,0 +1,214 @@
+
+===========================================================================
+1. INDICATEURS STATISTIQUES
+===========================================================================
+4424 étudiants. Taux d'abandon global : 32.1%
+
+Répartition des étudiants selon leur situation (%) :
+situation
+Diplômé           49.9
+Abandon           32.1
+Encore inscrit    17.9
+
+Variables numériques :
+                        moyenne  écart-type   min  médiane     max
+age_inscription           23.27        7.59  17.0    20.00   70.00
+note_diplome_precedent   132.61       13.19  95.0   133.10  190.00
+note_admission           126.98       14.48  95.0   126.10  190.00
+s1_inscrites               6.27        2.48   0.0     6.00   26.00
+s1_validees                4.71        3.09   0.0     5.00   26.00
+s1_moyenne                10.64        4.84   0.0    12.29   18.88
+s2_inscrites               6.23        2.20   0.0     6.00   23.00
+s2_validees                4.44        3.01   0.0     5.00   20.00
+s2_moyenne                10.23        5.21   0.0    12.20   18.57
+
+Variables 0/1 : pourcentage de '1' (sexe : homme ; régime : jour ; autres : oui)
+sexe            35.2
+deplace         54.8
+regime_cours    89.1
+debiteur        11.4
+frais_a_jour    88.1
+boursier        24.8
+
+===========================================================================
+2. PROFILS DES ÉTUDIANTS SELON LEUR SITUATION ACADÉMIQUE
+===========================================================================
+Profil moyen de chaque groupe (variables 0/1 : proportion) :
+situation               Abandon  Encore inscrit  Diplômé
+age_inscription           26.07           22.37    21.78
+note_diplome_precedent   131.11          131.21   134.08
+note_admission           124.96          125.53   128.79
+s1_inscrites               5.82            5.96     6.67
+s1_validees                2.55            4.32     6.23
+s1_moyenne                 7.26           11.13    12.64
+s2_inscrites               5.78            5.94     6.63
+s2_validees                1.94            4.06     6.18
+s2_moyenne                 5.90           11.12    12.70
+sexe                       0.49            0.39     0.25
+deplace                    0.47            0.55     0.60
+regime_cours               0.85            0.91     0.91
+debiteur                   0.22            0.11     0.05
+frais_a_jour               0.68            0.95     0.99
+boursier                   0.09            0.16     0.38
+
+Taux d'abandon selon la situation de l'étudiant :
+
+frais_a_jour :
+     abandon_%  effectif
+Non       86.6       528
+Oui       24.7      3896
+
+boursier :
+     abandon_%  effectif
+Non       38.7      3325
+Oui       12.2      1099
+
+debiteur :
+     abandon_%  effectif
+Non       28.3      3921
+Oui       62.0       503
+
+sexe :
+       abandon_%  effectif
+Femme       25.1      2868
+Homme       45.1      1556
+
+âge :
+                 abandon_%  effectif
+age_inscription                     
+≤ 19                  21.0      1952
+20-22                 25.9      1095
+23-25                 43.4       332
+26-30                 59.8       383
+> 30                  53.6       662
+
+unités validées (s1) :
+             abandon_%  effectif
+s1_validees                     
+0                 79.4       718
+1-2               71.4       287
+3-4               42.3       702
+5-6               13.8      1894
+7 et +            10.6       823
+
+unités validées (s2) :
+             abandon_%  effectif
+s2_validees                     
+0                 83.6       870
+1-2               64.7       312
+3-4               34.2       699
+5-6               10.8      1691
+7 et +             8.2       852
+
+filière :
+                                             abandon_%  effectif
+Technologies de production de biocarburants       66.7        12
+Équiculture                                       55.3       141
+Ingénierie informatique                           54.1       170
+Gestion (cours du soir)                           50.7       268
+Éducation de base                                 44.3       192
+Agronomie                                         41.0       210
+Hygiène bucco-dentaire                            38.4        86
+Animation et conception multimédia                38.1       215
+Tourisme                                          38.1       252
+Gestion de la publicité et du marketing           35.4       268
+Gestion                                           35.3       380
+Service social (cours du soir)                    33.0       215
+Journalisme et communication                      30.5       331
+Soins infirmiers vétérinaires                     26.7       337
+Conception de communication                       22.6       226
+Service social                                    18.3       355
+Soins infirmiers                                  15.4       766
+
+===========================================================================
+3. ASSIDUITÉ ET RÉUSSITE (indicateur de remplacement : unités suivies sans évaluation)
+===========================================================================
+Les absences et retards n'existent pas dans le dataset. On utilise la part des unités
+suivies sans aucune évaluation passée, qui traduit un étudiant présent sur le papier
+mais absent des évaluations. Étudiants sans unité inscrite exclus (taux non calculable).
+
+1er semestre :
+                   effectif  abandon_pct  taux_reussite  moyenne
+s1_taux_sans_eval                                               
+aucune                 3950        30.89           0.74    11.14
+moins de 20 %           160        37.50           0.69    11.63
+plus de 20 %            134        47.76           0.48     8.97
+Corrélation avec : taux de réussite -0.17 | moyenne -0.14 | abandon 0.08
+
+2e semestre :
+                   effectif  abandon_pct  taux_reussite  moyenne
+s2_taux_sans_eval                                               
+aucune                 3962        30.82           0.70    10.72
+moins de 20 %           145        35.86           0.69    11.21
+plus de 20 %            134        50.75           0.47     8.81
+Corrélation avec : taux de réussite -0.14 | moyenne -0.11 | abandon 0.10
+
+===========================================================================
+4. ENGAGEMENT PÉDAGOGIQUE (indicateur de remplacement : évaluations passées par unité)
+===========================================================================
+Les devoirs rendus et la participation n'existent pas dans le dataset. On utilise le nombre
+d'évaluations passées par unité suivie. Un chiffre très bas : l'étudiant ne se présente
+presque pas aux évaluations. Un chiffre élevé : plusieurs passages par unité (rattrapages).
+La relation n'est donc pas une droite : lire les tranches, pas la corrélation.
+
+1er semestre :
+                   effectif  abandon_pct  taux_reussite  moyenne
+s1_eval_par_unite                                               
+0,5 et -                169       100.00           0.00     0.00
+0,5 à 1                1283        24.47           0.79    11.34
+1 à 1,5                1580        22.53           0.84    12.22
+1,5 à 2                 859        38.18           0.64    10.95
+plus de 2               353        50.14           0.53    10.81
+Corrélation avec : taux de réussite -0.01 | moyenne 0.21 | abandon 0.00
+
+2e semestre :
+                   effectif  abandon_pct  taux_reussite  moyenne
+s2_eval_par_unite                                               
+0,5 et -                221        99.55           0.00     0.00
+0,5 à 1                1363        25.46           0.76    11.00
+1 à 1,5                1481        20.59           0.81    11.97
+1,5 à 2                 864        38.08           0.61    10.63
+plus de 2               315        45.40           0.50    10.67
+Corrélation avec : taux de réussite 0.05 | moyenne 0.25 | abandon -0.08
+
+Attention : ces indicateurs sont liés mécaniquement à la réussite (une unité non évaluée
+ne peut pas être validée). Ils montrent une association, pas une cause.
+
+===========================================================================
+5. RÉSULTATS ACADÉMIQUES ET PLATEFORMES NUMÉRIQUES
+===========================================================================
+Non réalisable : le dataset ne contient aucune donnée de connexion ou d'usage des plateformes.
+Aucun indicateur de remplacement honnête n'existe. À signaler comme limite dans le rapport.
+
+===========================================================================
+6. VARIABLES LES PLUS PERTINENTES (lien avec l'abandon, de 0 = aucun à 1 = total)
+===========================================================================
+Les 15 plus liées à l'abandon :
+         variable      type  lien                  signification
+ s2_taux_reussite    nombre  0.70  Taux de réussite, 2e semestre
+ s1_taux_reussite    nombre  0.64 Taux de réussite, 1er semestre
+       s2_moyenne    nombre  0.57           Moyenne, 2e semestre
+      s2_validees    nombre  0.57   Unités validées, 2e semestre
+       s1_moyenne    nombre  0.48          Moyenne, 1er semestre
+      s1_validees    nombre  0.48  Unités validées, 1er semestre
+     frais_a_jour catégorie  0.43      Frais de scolarité à jour
+ mode_candidature catégorie  0.29            Mode de candidature
+  age_inscription    nombre  0.25            Âge à l'inscription
+          filiere catégorie  0.25                        Filière
+         boursier catégorie  0.24                       Boursier
+         debiteur catégorie  0.23                       Débiteur
+diplome_precedent catégorie  0.21              Diplôme précédent
+             sexe catégorie  0.20                           Sexe
+  profession_mere catégorie  0.20          Profession de la mère
+
+Les 5 moins liées :
+         variable   type  lien                        signification
+s2_eval_par_unite nombre  0.08   Évaluations par unité, 2e semestre
+     s1_sans_eval nombre  0.05 Unités sans évaluation, 1er semestre
+     s2_creditees nombre  0.03        Unités créditées, 2e semestre
+     s1_creditees nombre  0.03       Unités créditées, 1er semestre
+s1_eval_par_unite nombre  0.00  Évaluations par unité, 1er semestre
+
+===========================================================================
+7. GRAPHIQUES (enregistrés dans figures/)
+===========================================================================

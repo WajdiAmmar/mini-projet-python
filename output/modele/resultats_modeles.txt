@@ -1,0 +1,94 @@
+
+===========================================================================
+COMMENT LIRE LES RÉSULTATS
+===========================================================================
+Cible : abandon (1) ou pas d'abandon (0). Le modèle donne une probabilité d'abandon.
+Seuil d'alerte : choisi pour détecter au moins 85% des abandons (rappel).
+  rappel    = part des vrais abandons détectés (plus c'est haut, moins de faux négatifs)
+  précision = part des alertes qui sont de vrais abandons
+  FN = abandons manqués (l'erreur la plus grave) ; FP = fausses alertes
+  AUC = capacité à classer du moins risqué au plus risqué (0,5 = hasard, 1 = parfait)
+Tableau : calculé par validation croisée (5 parties) sur les 80 % d'entraînement.
+Test final : le meilleur modèle est essayé une seule fois sur les 20 % mis de côté.
+
+Étudiants : 3539 pour l'entraînement, 885 pour le test. Part d'abandons : 32.1%
+
+===========================================================================
+Modèle A : profil + 1er semestre  (25 variables)
+===========================================================================
+Comparaison (validation croisée) :
+               modèle   AUC  seuil  rappel  précision    F1  abandons manqués (FN)  fausses alertes (FP)
+Régression logistique 0.901   0.22   0.857      0.653 0.741                    163                   518
+    Arbre de décision 0.854   0.15   0.870      0.558 0.680                    148                   784
+      Forêt aléatoire 0.897   0.25   0.854      0.624 0.721                    166                   584
+    Gradient Boosting 0.896   0.20   0.854      0.641 0.732                    166                   544
+
+Meilleur modèle : Régression logistique | seuil d'alerte : 0.22
+
+Test final (885 étudiants jamais vus) :
+AUC : 0.908
+rappel                     0.856
+précision                  0.673
+F1                         0.753
+abandons manqués (FN)     41.000
+fausses alertes (FP)     118.000
+
+Niveaux de risque (faible < 0.22 ; moyen < 0.6 ; élevé ensuite) :
+        étudiants  part d'abandons réels
+niveau                                  
+Faible        524                  0.078
+Moyen         152                  0.395
+Élevé         209                  0.876
+
+Les 10 variables les plus importantes (perte d'AUC si on les mélange) :
+s1_validees         0.242
+frais_a_jour        0.041
+s1_inscrites        0.036
+s1_creditees        0.027
+age_inscription     0.009
+filiere             0.008
+sexe                0.006
+mode_candidature    0.005
+profession_pere     0.004
+s1_taux_reussite    0.003
+
+===========================================================================
+Modèle B : profil + 1er et 2e semestre  (32 variables)
+===========================================================================
+Comparaison (validation croisée) :
+               modèle   AUC  seuil  rappel  précision    F1  abandons manqués (FN)  fausses alertes (FP)
+Régression logistique 0.919   0.24   0.850      0.700 0.768                    170                   414
+    Arbre de décision 0.880   0.14   0.854      0.610 0.712                    166                   620
+      Forêt aléatoire 0.916   0.29   0.853      0.702 0.770                    167                   412
+    Gradient Boosting 0.916   0.24   0.851      0.697 0.767                    169                   420
+
+Meilleur modèle : Régression logistique | seuil d'alerte : 0.24
+
+Test final (885 étudiants jamais vus) :
+AUC : 0.929
+rappel                    0.856
+précision                 0.723
+F1                        0.784
+abandons manqués (FN)    41.000
+fausses alertes (FP)     93.000
+
+Niveaux de risque (faible < 0.24 ; moyen < 0.6 ; élevé ensuite) :
+        étudiants  part d'abandons réels
+niveau                                  
+Faible        549                  0.075
+Moyen         118                  0.398
+Élevé         218                  0.899
+
+Les 10 variables les plus importantes (perte d'AUC si on les mélange) :
+s1_validees         0.093
+s2_taux_reussite    0.052
+s2_validees         0.041
+frais_a_jour        0.028
+s2_inscrites        0.014
+s1_inscrites        0.008
+s2_creditees        0.006
+filiere             0.006
+age_inscription     0.004
+s1_creditees        0.004
+
+Rappel : ces résultats aident à repérer les étudiants à risque. Ils ne constituent pas une décision automatique concernant l'étudiant.
